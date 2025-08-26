@@ -1,0 +1,39 @@
+def run_system():
+    # 1. Cadastro de usuários
+    usuarios = ["admin", "banana", "carlinhos", "dalva"]
+    print("\n--- Usuários Cadastrados ---")
+    for usuario in usuarios:
+        print(usuario)
+
+    # 2. Relatório de IDs de sessão
+    print("\n--- IDs de Sessão ---")
+    for id_sessao in range(1001, 1005):
+        print(id_sessao)
+
+    # 3. Verificação de senha padrão
+    senha_padrao = "123456"
+    print("\n--- Verificação de Senha Padrão ---")
+    for caractere in senha_padrao:
+        print(caractere)
+
+if __name__ == "__main__":
+    run_system
+
+
+
+
+
+
+
+def validate_password():
+    password = input("Digite a senha: ")
+
+    if len(password) == 8:
+        print("Senha válida!")
+    else:
+        print("Senha inválida! Deve conter exatamente 8 caracteres.")
+
+if __name__ == "__main__":
+    validate_password()
+
+
